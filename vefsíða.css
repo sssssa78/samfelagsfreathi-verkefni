@@ -16,6 +16,8 @@ h1{
     display: flex;
     grid-template-columns: 1fr, 1fr, 1fr;
     justify-content: center;
+    justify-self: center;
+    justify-items: center;
     gap: 1.5rem;
     margin: 5px;
 }
