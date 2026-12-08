@@ -8,6 +8,7 @@ header{
     margin: 0 auto;
     justify-self: center;
     justify-items: center;
+    background-color: white;
 }
 h1{
     justify-content: center;
