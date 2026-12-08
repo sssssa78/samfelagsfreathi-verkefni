@@ -3,5 +3,12 @@
     height: 100%;
 }
 header{
-    margin-bottom: 2rem;
+    margin-bottom: 5rem;
+    justify-content: center;
+    
+}
+.grid1{
+    display: grid;
+    grid-template-columns: 1;
+    justify-content: center;
 }
