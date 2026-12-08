@@ -17,3 +17,7 @@ h1{
     grid-template-columns: 1fr, 1fr, 1fr;
     justify-content: center;
 }
+.grid2{
+    display: grid;
+    grid-template-columns: 1fr,1fr;
+}
