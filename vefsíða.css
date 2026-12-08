@@ -6,6 +6,7 @@ header{
     margin-bottom: 5rem;
     justify-content: center;
     margin: 0 auto;
+    justify-self: center;
 }
 .grid1{
     display: grid;
