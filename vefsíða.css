@@ -9,6 +9,9 @@ header{
     justify-self: center;
     justify-items: center;
 }
+h1{
+    justify-content: center;
+}
 .grid1{
     display: grid;
     grid-template-columns: 1;
