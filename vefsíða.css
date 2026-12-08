@@ -22,3 +22,6 @@ h1{
     grid-template-columns: 1fr,1fr;
     gap: 3rem
 }
+.half{
+    width: 50%;
+}
