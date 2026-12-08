@@ -34,5 +34,8 @@ h1{
 }
 
 .box{
-margin: 5rem;
+    margin: 5rem;
+    justify-content: center;
+    justify-self: center;
+    justify-items: center;
 }
